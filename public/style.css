@@ -1,0 +1,9 @@
+body { font-family: Arial; max-width: 600px; margin: auto; padding: 20px; }
+
+input, button { padding: 10px; margin: 5px 0; }
+
+ul { list-style: none; padding: 0; }
+
+li { background: #f0f0f0; padding: 10px; margin: 5px 0; display: flex; justify-content: space-between; }
+
+.feita { text-decoration: line-through; color: gray; }
