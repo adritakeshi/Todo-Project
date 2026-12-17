@@ -9,10 +9,10 @@ Aplicação web simples para adicionar tarefas, marcá-las como concluídas e re
 
 ## Executar localmente
 
-1. Em um terminal na raiz do repositório, inicie uma versão compatível do JSON Server:
+1. Em um terminal na raiz do repositório, inicie o JSON Server 0.17.4:
 
    ```bash
-   npx json-server --watch db.json --port 3000
+   npx json-server@0.17.4 --watch db.json --port 3000
    ```
 
 2. Em outro terminal, sirva a interface:
